@@ -1,5 +1,4 @@
 # Ex02 Time Table
-## Date:
 
 ## AIM
 To write a html webpage page to display your slot timetable.
@@ -41,22 +40,25 @@ Execute the program using runserver command.
 
 <tr>
     <th>DAY</th>
-    <th>9-10</th>
-    <th>10.15-11</th>
-    <th>12-1</th>
+    <th>8-9.30</th>
+    <th>9.45-11.15</th>
+    <th>11.15-1.15</th>
+    <th>1.15-3</th>
 </tr>
 
 <tr>
     <td>Monday</td>
     <td>Python</td>
-    <td>Web</td>
     <td>EDM</td>
+    <td>Break</td>
+    <td>Web</td>
 </tr>
 
 <tr>
     <td>Tuesday</td>
     <td>Web</td>
     <td>EDM</td>
+    <td>Break</td>
     <td>Python</td>
 </tr>
 
@@ -64,6 +66,7 @@ Execute the program using runserver command.
     <td>Wednesday</td>
     <td>EDM</td>
     <td>Python</td>
+    <td>Break</td>
     <td>Web</td>
 </tr>
 
@@ -71,6 +74,7 @@ Execute the program using runserver command.
     <td>Thursday</td>
     <td>Python</td>
     <td>Web</td>
+    <td>Break</td>
     <td>EDM</td>
 </tr>
 
@@ -78,6 +82,7 @@ Execute the program using runserver command.
     <td>Friday</td>
     <td>Web</td>
     <td>Python</td>
+    <td>Break</td>
     <td>EDM</td>
 </tr>
 
@@ -85,10 +90,12 @@ Execute the program using runserver command.
 
 </body>
 </html>
+
 ~~~
 ## OUTPUT
 
-<img width="1530" height="790" alt="image" src="https://github.com/user-attachments/assets/753541b1-f308-49ea-b97e-15b55e312894" />
+<img width="1441" height="766" alt="image" src="https://github.com/user-attachments/assets/3cd2406d-0af1-4ed4-b060-9437f11e124d" />
+
 
 ## RESULT
 The program for creating slot timetable using basic HTML tags is executed successfully.
